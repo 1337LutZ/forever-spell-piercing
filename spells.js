@@ -9,6 +9,7 @@ export const SPELLS = [
   { cls: "Druid", name: "Insect Swarm", school: "Nature", hit: null, ticks: true, source: "logs", binary: true },
   { cls: "Druid", name: "Hurricane", school: "Nature", hit: null, ticks: false, source: "logs", binary: true },
   { cls: "Druid", name: "Entangling Roots", school: "Nature", hit: null, ticks: false, source: "logs", binary: true },
+  { cls: "Druid", name: "Thorns", school: "Nature", hit: true, ticks: null, source: "rule", note: "Not counted in the logs yet." },
 
   { cls: "Hunter", name: "Arcane Shot", school: "Arcane", hit: true, ticks: null, source: "logs", note: "177 bonuses in 2,100 hits from 26 hunters, 175 expected." },
   { cls: "Hunter", name: "Volley", school: "Arcane", hit: true, ticks: null, source: "rule", note: "Leans no: 0 bonuses in 987 hits, but all from one hunter." },
@@ -24,6 +25,7 @@ export const SPELLS = [
   { cls: "Mage", name: "Fireball", school: "Fire", hit: true, ticks: false, source: "logs" },
   { cls: "Mage", name: "Scorch", school: "Fire", hit: true, ticks: null, source: "logs" },
   { cls: "Mage", name: "Pyroblast", school: "Fire", hit: true, ticks: true, source: "logs" },
+  { cls: "Mage", name: "Ignite", school: "Fire", hit: null, ticks: false, source: "rule", note: "Its damage comes from the crit, which was already resisted, so the ticks roll no resist again. Not counted in the logs yet." },
   { cls: "Mage", name: "Flamestrike", school: "Fire", hit: true, ticks: false, source: "logs", binary: true },
   { cls: "Mage", name: "Blast Wave", school: "Fire", hit: true, ticks: null, source: "logs", binary: true },
   { cls: "Mage", name: "Frostbolt", school: "Frost", hit: true, ticks: null, source: "logs", binary: true },
@@ -42,6 +44,7 @@ export const SPELLS = [
   { cls: "Priest", name: "Devouring Plague", school: "Shadow", hit: null, ticks: true, source: "logs" },
   { cls: "Priest", name: "Shadow Word: Pain", school: "Shadow", hit: null, ticks: false, source: "logs" },
   { cls: "Priest", name: "Starshards", school: "Arcane", hit: null, ticks: true, source: "logs" },
+  { cls: "Priest", name: "Shadowguard", school: "Shadow", hit: true, ticks: null, source: "rule", note: "Not counted in the logs yet." },
   { cls: "Priest", name: "Smite, Holy Fire, Holy Nova", school: "Holy", hit: false, ticks: false, source: "rule" },
 
   { cls: "Rogue", name: "Instant Poison", school: "Nature", hit: true, ticks: null, source: "rule", note: "No rogue with enough piercing logged poisons." },
@@ -49,6 +52,7 @@ export const SPELLS = [
 
   { cls: "Shaman", name: "Lightning Bolt", school: "Nature", hit: true, ticks: null, source: "logs" },
   { cls: "Shaman", name: "Chain Lightning", school: "Nature", hit: true, ticks: null, source: "logs" },
+  { cls: "Shaman", name: "Lightning Overload", school: "Nature", hit: true, ticks: null, source: "rule", note: "The extra Lightning Bolts and Chain Lightnings, which have their own spell ids. Not counted in the logs yet." },
   { cls: "Shaman", name: "Earth Shock", school: "Nature", hit: true, ticks: null, source: "logs", binary: true },
   { cls: "Shaman", name: "Frost Shock", school: "Frost", hit: true, ticks: null, source: "logs", binary: true },
   { cls: "Shaman", name: "Flame Shock", school: "Fire", hit: true, ticks: false, source: "logs" },
@@ -56,6 +60,7 @@ export const SPELLS = [
   { cls: "Shaman", name: "Lightning Shield", school: "Nature", hit: true, ticks: null, source: "logs" },
   { cls: "Shaman", name: "Flametongue Attack", school: "Fire", hit: true, ticks: null, source: "logs" },
   { cls: "Shaman", name: "Frostbrand Attack", school: "Frost", hit: true, ticks: null, source: "logs", note: "20 bonuses in 82 hits from 8 shamans, 10 expected; still few hits.", binary: true },
+  { cls: "Shaman", name: "Flametongue Totem", school: "Fire", hit: true, ticks: null, source: "rule", note: "The weapon proc the totem gives. The wielder deals it, not the totem. Not counted in the logs yet." },
   {
     cls: "Shaman",
     name: "Magma Totem, Searing Totem",
